@@ -1,0 +1,13 @@
+v 4
+file . "tpm.vhdl" "7bf08b2de92f34814eb17ff457336ea0217959b4" "20251111094413.281":
+  entity tpm at 1( 0) + 0 on 21;
+  architecture behavioral of tpm at 12( 205) + 0 on 22;
+file . "encryption.vhdl" "5a3865426d6cffbf9f3f6aa8c1b19753ca3525f8" "20251111094413.188":
+  entity encryption at 1( 0) + 0 on 17;
+  architecture behavioral of encryption at 12( 214) + 0 on 18;
+file . "key.vhdl" "7874132020e89557c697cab4d9839667b0118767" "20251111094413.245":
+  entity ckey at 1( 0) + 0 on 19;
+  architecture behavioral of ckey at 11( 148) + 0 on 20;
+file . "backdoor.vhdl" "551d03d76080bf9b2305b436bdaa45ec32a75fa5" "20251111094413.140":
+  entity backdoor at 1( 0) + 0 on 15;
+  architecture behavioral of backdoor at 12( 187) + 0 on 16;
